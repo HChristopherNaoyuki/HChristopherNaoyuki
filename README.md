@@ -3,6 +3,9 @@
 |  Naoyuki "Yuki" Christopher Higaki                            |
 |  POSITION: Software Developer                                 |
 +---------------------------------------------------------------+
+|  EDUCATION                                                    |
+|  - Diploma in Information Technology in Software Development  |
++---------------------------------------------------------------+
 |  ATTRIBUTES                                                   |
 |                                                               |
 |  Problem Solving       79                                     |
@@ -14,6 +17,7 @@
 +---------------------------------------------------------------+
 |  PREFERRED OS                                                 |
 |  - Primary: Fedora Linux                                      |
+|  - Virtual Machine: Ubuntu Linux                              |
 |  - Virtual Machine: Windows 11                                |
 +---------------------------------------------------------------+
 |  FOCUS                                                        |
